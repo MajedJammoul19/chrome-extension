@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shopping List</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-wrap">
+    <header class="popup-header">
+      <h1>Shopping List</h1>
+    </header>
+
+    <!-- PREVIEW AREA -->
+    <div id="preview" class="preview">Loading current tab info...</div>
+
+    <!-- Category selection and save button -->
+    <div class="controls">
+      <select id="category-select">
+        <option value="Books">Books</option>
+        <option value="Clothes">Clothes</option>
+        <option value="Shoes">Shoes</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Pets">Pets</option>
+        <option value="Health">Health</option>
+      </select>
+      <button id="save-btn">Save Item</button>
+    </div>
+
+    <!-- Message for user feedback -->
+    <div id="msg" class="msg"></div>
+
+    <!-- Saved shopping list -->
+    <div id="list" class="list"></div>
+
+    <footer class="popup-footer">
+      <button id="clear-btn" class="link-btn">Clear All</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
